@@ -1,5 +1,5 @@
-#EXTM3U max-conn="2" url-tvg="http://de.russkoe-iptv.com:8080/epg.xml.gz" catchup-type="shift"
-#EXTINF:0 group-title="Общероссийские" tvg-id="pervyj" tvg-logo="http://de.russkoe-iptv.com:8080/streams/pervyj.png" tvg-rec="7" catchup-days="7",Первый канал
+#EXTM3U
+#EXTINF:-1,Первый канал
 http://de.russkoe-iptv.com:8080/s/frzniqx0/pervyj.m3u8
 #EXTINF:0 group-title="Общероссийские" tvg-id="rossija" tvg-logo="http://de.russkoe-iptv.com:8080/streams/rossija1.png" tvg-rec="7" catchup-days="7",Россия 1
 http://de.russkoe-iptv.com:8080/s/frzniqx0/rossija.m3u8
